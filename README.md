@@ -2,7 +2,7 @@
 
 <br>
 
-**Helo! I'm a Hobby Developer and Aviation Geek who likes cheese**
+**Helo! I like cheese**
 
 <br>
 
